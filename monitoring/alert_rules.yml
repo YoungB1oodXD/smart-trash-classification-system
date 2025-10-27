@@ -1,0 +1,96 @@
+# Prometheus告警规则 - 智能垃圾分类系统
+
+groups:
+  - name: waste_classifier_alerts
+    rules:
+      # 应用程序健康检查
+      - alert: ApplicationDown
+        expr: up{job="waste-classifier"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "垃圾分类应用程序宕机"
+          description: "垃圾分类应用程序已经宕机超过1分钟"
+
+      # 高响应时间告警
+      - alert: HighResponseTime
+        expr: histogram_quantile(0.95, rate(flask_request_duration_seconds_bucket[5m])) > 2
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "应用响应时间过高"
+          description: "95%的请求响应时间超过2秒，持续5分钟"
+
+      # 高错误率告警
+      - alert: HighErrorRate
+        expr: rate(flask_request_exceptions_total[5m]) > 0.1
+        for: 2m
+        labels:
+          severity: warning
+        annotations:
+          summary: "应用错误率过高"
+          description: "应用错误率超过10%，持续2分钟"
+
+      # CPU使用率告警
+      - alert: HighCPUUsage
+        expr: rate(process_cpu_seconds_total[5m]) * 100 > 80
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "CPU使用率过高"
+          description: "CPU使用率超过80%，持续5分钟"
+
+      # 内存使用率告警
+      - alert: HighMemoryUsage
+        expr: process_resident_memory_bytes / (1024*1024*1024) > 2
+        for: 5m
+        labels:
+          severity: warning
+        annotations:
+          summary: "内存使用率过高"
+          description: "内存使用超过2GB，持续5分钟"
+
+      # 磁盘空间告警
+      - alert: LowDiskSpace
+        expr: (node_filesystem_avail_bytes{mountpoint="/"} / node_filesystem_size_bytes{mountpoint="/"}) * 100 < 10
+        for: 5m
+        labels:
+          severity: critical
+        annotations:
+          summary: "磁盘空间不足"
+          description: "根分区可用空间少于10%"
+
+  - name: infrastructure_alerts
+    rules:
+      # Redis连接告警
+      - alert: RedisDown
+        expr: up{job="redis"} == 0
+        for: 1m
+        labels:
+          severity: warning
+        annotations:
+          summary: "Redis服务宕机"
+          description: "Redis缓存服务已经宕机超过1分钟"
+
+      # Nginx告警
+      - alert: NginxDown
+        expr: up{job="nginx"} == 0
+        for: 1m
+        labels:
+          severity: critical
+        annotations:
+          summary: "Nginx代理服务宕机"
+          description: "Nginx反向代理服务已经宕机超过1分钟"
+
+      # 高请求量告警
+      - alert: HighRequestVolume
+        expr: rate(nginx_http_requests_total[5m]) > 100
+        for: 5m
+        labels:
+          severity: info
+        annotations:
+          summary: "请求量过高"
+          description: "每秒请求量超过100，持续5分钟"

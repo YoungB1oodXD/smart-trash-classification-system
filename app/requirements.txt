@@ -1,0 +1,11 @@
+Flask
+Flask-SQLAlchemy
+opencv-python
+ultralytics
+requests
+jieba
+torch
+torchvision
+Pillow
+werkzeug
+ollama==0.6.0

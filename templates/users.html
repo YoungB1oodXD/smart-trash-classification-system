@@ -1,0 +1,116 @@
+{% extends 'base.html' %}
+
+{% block title %}用户列表 - 用户管理系统{% endblock %}
+
+{% block content %}
+<div class="bg-white rounded-lg shadow-md p-6">
+    <h2 class="text-2xl font-bold mb-6">用户列表</h2>
+    
+    <div id="alert" class="hidden mb-4 p-4 rounded"></div>
+    
+    <div class="overflow-x-auto">
+        <table class="min-w-full divide-y divide-gray-200">
+            <thead class="bg-gray-50">
+                <tr>
+                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">ID</th>
+                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">用户名</th>
+                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">邮箱</th>
+                    <th scope="col" class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">注册时间</th>
+                </tr>
+            </thead>
+            <tbody id="userTableBody" class="bg-white divide-y divide-gray-200">
+                <!-- 用户数据将通过JavaScript动态加载 -->
+                <tr>
+                    <td colspan="4" class="px-6 py-4 text-center text-sm text-gray-500">加载中...</td>
+                </tr>
+            </tbody>
+        </table>
+    </div>
+</div>
+{% endblock %}
+
+{% block scripts %}
+<script>
+    document.addEventListener('DOMContentLoaded', function() {
+        const userTableBody = document.getElementById('userTableBody');
+        const alertBox = document.getElementById('alert');
+        
+        // 检查用户是否已登录
+        const user = JSON.parse(localStorage.getItem('user') || 'null');
+        if (!user) {
+            showAlert('请先登录', 'error');
+            setTimeout(() => {
+                window.location.href = '/';
+            }, 1500);
+            return;
+        }
+        
+        // 加载用户列表
+        loadUsers();
+        
+        async function loadUsers() {
+            try {
+                const response = await fetch('/api/users');
+                const data = await response.json();
+                
+                if (response.ok) {
+                    if (data.users && data.users.length > 0) {
+                        // 渲染用户列表
+                        userTableBody.innerHTML = data.users.map(user => `
+                            <tr>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">${user.id}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm font-medium text-gray-900">${user.username}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">${user.email}</td>
+                                <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">${formatDate(user.created_at)}</td>
+                            </tr>
+                        `).join('');
+                    } else {
+                        userTableBody.innerHTML = `
+                            <tr>
+                                <td colspan="4" class="px-6 py-4 text-center text-sm text-gray-500">暂无用户数据</td>
+                            </tr>
+                        `;
+                    }
+                } else {
+                    showAlert(data.message || '获取用户列表失败', 'error');
+                    userTableBody.innerHTML = `
+                        <tr>
+                            <td colspan="4" class="px-6 py-4 text-center text-sm text-gray-500">加载失败</td>
+                        </tr>
+                    `;
+                }
+            } catch (error) {
+                showAlert('发生错误，请稍后再试', 'error');
+                userTableBody.innerHTML = `
+                    <tr>
+                        <td colspan="4" class="px-6 py-4 text-center text-sm text-gray-500">加载失败</td>
+                    </tr>
+                `;
+            }
+        }
+        
+        function formatDate(dateString) {
+            const date = new Date(dateString);
+            return date.toLocaleString('zh-CN', {
+                year: 'numeric',
+                month: '2-digit',
+                day: '2-digit',
+                hour: '2-digit',
+                minute: '2-digit',
+                second: '2-digit'
+            });
+        }
+        
+        function showAlert(message, type) {
+            alertBox.textContent = message;
+            alertBox.classList.remove('hidden', 'bg-red-100', 'text-red-800', 'bg-green-100', 'text-green-800');
+            
+            if (type === 'error') {
+                alertBox.classList.add('bg-red-100', 'text-red-800');
+            } else {
+                alertBox.classList.add('bg-green-100', 'text-green-800');
+            }
+        }
+    });
+</script>
+{% endblock %}

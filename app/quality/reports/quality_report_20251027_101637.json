@@ -1,0 +1,2148 @@
+{
+  "timestamp": "2025-10-27T10:16:37.554022",
+  "metrics": {
+    "total_issues": 264,
+    "severity_distribution": {
+      "warning": 6,
+      "info": 258
+    },
+    "type_distribution": {
+      "style": 236,
+      "documentation": 22,
+      "imports": 5,
+      "complexity": 1
+    },
+    "file_distribution": {
+      ".\\main.py": 7,
+      ".\\prepare_dataset.py": 2,
+      ".\\train_yolo.py": 1,
+      ".\\api\\routes.py": 44,
+      ".\\database\\models.py": 53,
+      ".\\models\\lightweight_classifier.py": 9,
+      ".\\monitoring\\performance_monitor.py": 51,
+      ".\\quality\\code_quality.py": 52,
+      ".\\tests\\test_app.py": 45
+    },
+    "quality_score": 0
+  },
+  "issues": [
+    {
+      "type": "style",
+      "severity": "warning",
+      "file": ".\\main.py",
+      "line": 15,
+      "message": "行长度超过120字符 (132字符)",
+      "rule": "line-length"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\main.py",
+      "line": 59,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\main.py",
+      "line": 64,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\main.py",
+      "line": 40,
+      "message": "函数 index 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\main.py",
+      "line": 73,
+      "message": "函数 segment_text 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\main.py",
+      "line": 82,
+      "message": "函数 results 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "imports",
+      "severity": "info",
+      "file": ".\\main.py",
+      "line": 4,
+      "message": "可能未使用的导入: cv2",
+      "rule": "unused-import"
+    },
+    {
+      "type": "style",
+      "severity": "warning",
+      "file": ".\\prepare_dataset.py",
+      "line": 62,
+      "message": "行长度超过120字符 (147字符)",
+      "rule": "line-length"
+    },
+    {
+      "type": "style",
+      "severity": "warning",
+      "file": ".\\prepare_dataset.py",
+      "line": 65,
+      "message": "行长度超过120字符 (149字符)",
+      "rule": "line-length"
+    },
+    {
+      "type": "style",
+      "severity": "warning",
+      "file": ".\\train_yolo.py",
+      "line": 31,
+      "message": "行长度超过120字符 (122字符)",
+      "rule": "line-length"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 52,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 61,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 63,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 70,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 78,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 85,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 91,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 95,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 98,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 110,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 121,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 125,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 141,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 145,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 147,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 155,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 174,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 183,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 185,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 192,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 194,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 199,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 214,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 229,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 233,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 235,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 243,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 259,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 264,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 266,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 272,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 283,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 285,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 286,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 290,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 294,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 297,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 306,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 319,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 329,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 336,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 367,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\api\\routes.py",
+      "line": 373,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "complexity",
+      "severity": "warning",
+      "file": ".\\api\\routes.py",
+      "line": 44,
+      "message": "函数 classify_trash 复杂度过高 (复杂度: 11)",
+      "rule": "cyclomatic-complexity"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 10,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 18,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 22,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 25,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 40,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 48,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 53,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 56,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 59,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 76,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 85,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 88,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 91,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 104,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 108,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 118,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 127,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 131,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 134,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 148,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 152,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 162,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 172,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 175,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 178,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 196,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 203,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 207,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 210,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 226,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 230,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 233,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 241,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 244,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 246,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 249,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 251,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 254,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 256,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 259,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 261,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 23,
+      "message": "函数 __repr__ 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 26,
+      "message": "函数 to_dict 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 57,
+      "message": "函数 __repr__ 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 60,
+      "message": "函数 to_dict 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 89,
+      "message": "函数 __repr__ 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 92,
+      "message": "函数 to_dict 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 132,
+      "message": "函数 __repr__ 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 135,
+      "message": "函数 to_dict 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 176,
+      "message": "函数 __repr__ 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 179,
+      "message": "函数 to_dict 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 208,
+      "message": "函数 __repr__ 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\database\\models.py",
+      "line": 211,
+      "message": "函数 to_dict 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\models\\lightweight_classifier.py",
+      "line": 15,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\models\\lightweight_classifier.py",
+      "line": 26,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\models\\lightweight_classifier.py",
+      "line": 35,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\models\\lightweight_classifier.py",
+      "line": 44,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\models\\lightweight_classifier.py",
+      "line": 55,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\models\\lightweight_classifier.py",
+      "line": 16,
+      "message": "函数 __init__ 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "imports",
+      "severity": "info",
+      "file": ".\\models\\lightweight_classifier.py",
+      "line": 6,
+      "message": "可能未使用的导入: torch",
+      "rule": "unused-import"
+    },
+    {
+      "type": "imports",
+      "severity": "info",
+      "file": ".\\models\\lightweight_classifier.py",
+      "line": 8,
+      "message": "可能未使用的导入: torchvision.transforms",
+      "rule": "unused-import"
+    },
+    {
+      "type": "imports",
+      "severity": "info",
+      "file": ".\\models\\lightweight_classifier.py",
+      "line": 10,
+      "message": "可能未使用的导入: numpy",
+      "rule": "unused-import"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 29,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 44,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 49,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 52,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 58,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 65,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 72,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 79,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 88,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 94,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 100,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 103,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 105,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 109,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 115,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 119,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 123,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 130,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 135,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 144,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 148,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 153,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 156,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 167,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 171,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 176,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 182,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 185,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 188,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "warning",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 198,
+      "message": "行长度超过120字符 (126字符)",
+      "rule": "line-length"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 200,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 202,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 206,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 211,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 216,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 218,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 223,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 238,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 241,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 244,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 247,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 269,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 281,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 283,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 290,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 298,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 303,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 308,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 312,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 30,
+      "message": "函数 __init__ 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\monitoring\\performance_monitor.py",
+      "line": 267,
+      "message": "函数 decorated_function 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 21,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 26,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 30,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 33,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 36,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 41,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 48,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 51,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 54,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 57,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 61,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 65,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 69,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 71,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 75,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 87,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 98,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 109,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 114,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 118,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 128,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 141,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 151,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 155,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 166,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 168,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 172,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 183,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 195,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 200,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 209,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 220,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 223,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 228,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 238,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 252,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 255,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 259,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 265,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 271,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 277,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 285,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 299,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 304,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 308,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 311,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 314,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 323,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 331,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 336,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 342,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\quality\\code_quality.py",
+      "line": 22,
+      "message": "函数 __init__ 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 21,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 28,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 35,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 43,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 49,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 53,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 54,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 57,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 61,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 64,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 67,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 70,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 75,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 79,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 82,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 88,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 93,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 96,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 103,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 108,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 112,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 116,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 118,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 122,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 127,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 129,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 138,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 144,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 148,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 152,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 161,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 166,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 171,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 175,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 179,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 183,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 191,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 196,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 200,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 206,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "style",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 213,
+      "message": "行末有多余空格",
+      "rule": "trailing-whitespace"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 104,
+      "message": "函数 setUp 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 162,
+      "message": "函数 setUp 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "documentation",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 130,
+      "message": "函数 make_request 缺少文档字符串",
+      "rule": "missing-docstring"
+    },
+    {
+      "type": "imports",
+      "severity": "info",
+      "file": ".\\tests\\test_app.py",
+      "line": 9,
+      "message": "可能未使用的导入: json",
+      "rule": "unused-import"
+    }
+  ],
+  "summary": {
+    "total_files_checked": 9,
+    "total_issues": 264,
+    "critical_issues": 0,
+    "quality_score": 0
+  }
+}

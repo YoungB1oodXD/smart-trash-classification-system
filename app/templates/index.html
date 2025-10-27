@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>智能垃圾分类辅助系统</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header class="header">
+            <h1><i class="fas fa-recycle"></i> 智能垃圾分类辅助系统</h1>
+            <p class="subtitle">AI驱动的环保分类解决方案</p>
+        </header>
+
+        <main class="main-content">
+            <!-- 图像分类区域 -->
+            <section class="classification-section">
+                <h2><i class="fas fa-camera"></i> 垃圾图像识别</h2>
+                <div class="upload-area" id="upload-area">
+                    <div class="upload-content">
+                        <i class="fas fa-cloud-upload-alt upload-icon"></i>
+                        <p class="upload-text">拖拽图片到此处或点击上传</p>
+                        <p class="upload-hint">支持 JPG、PNG 格式，最大 5MB</p>
+                        <button type="button" class="upload-btn" id="upload-btn">
+                            <i class="fas fa-plus"></i> 选择文件
+                        </button>
+                    </div>
+                    <input id="file-input" type="file" name="file" accept="image/*" style="display: none;" required>
+                </div>
+                
+                <!-- 预览区域 -->
+                <div class="preview-area" id="preview-area" style="display: none;">
+                    <img id="preview-image" src="" alt="预览图片">
+                    <div class="preview-actions">
+                        <button type="button" class="btn btn-primary" id="classify-btn">
+                            <i class="fas fa-search"></i> 开始识别
+                        </button>
+                        <button type="button" class="btn btn-secondary" id="reset-btn">
+                            <i class="fas fa-times"></i> 重新选择
+                        </button>
+                    </div>
+                </div>
+
+                <!-- 结果显示区域 -->
+                <div class="result-area" id="result-area" style="display: none;">
+                    <div class="result-card">
+                        <div class="result-header">
+                            <h3><i class="fas fa-check-circle"></i> 识别结果</h3>
+                        </div>
+                        <div class="result-content">
+                            <div class="result-item">
+                                <span class="result-label">垃圾类型：</span>
+                                <span class="result-value" id="trashType"></span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">置信度：</span>
+                                <span class="result-value" id="confidence"></span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">分类建议：</span>
+                                <span class="result-value" id="categoryAdvice"></span>
+                            </div>
+                            <div class="result-item">
+                                <span class="result-label">处理注意事项：</span>
+                                <span class="result-value" id="disposalNotes"></span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- 环保问答区域 -->
+            <section class="qa-section">
+                <h2><i class="fas fa-question-circle"></i> 环保知识问答</h2>
+                <div class="chat-container">
+                    <div class="chat-messages" id="chat-messages">
+                        <div class="message bot-message">
+                            <div class="message-content">
+                                <i class="fas fa-robot"></i>
+                                <p>您好！我是环保知识助手，可以回答关于垃圾分类、环保法规等问题。请随时提问！</p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="chat-input-area">
+                        <div class="input-group">
+                            <input type="text" id="question-input" placeholder="请输入您的环保问题..." maxlength="500">
+                        <button type="button" class="btn btn-primary" id="send-btn">
+                            <i class="fas fa-paper-plane"></i> 发送
+                        </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- 加载指示器 -->
+        <div class="loading-overlay" id="loading-overlay" style="display: none;">
+            <div class="loading-content">
+                <div class="spinner"></div>
+                <p>正在处理中...</p>
+            </div>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
